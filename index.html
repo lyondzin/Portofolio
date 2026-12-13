@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portofolio | Leonard Deven Djohan</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="overflow-x-hidden">
+<div id="glow"></div>
+
+<nav class="sticky top-0 z-10  bg-[#0d1230]">
+  <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+    <a href="#home" class="font-bold text-lg">Leonard Deven Djohan</a>
+    <div class="flex gap-4 text-sm text-slate-300">
+      <a href="#skills" class="hover:text-[#ffb454]">Skill</a>
+      <a href="#projects" class="hover:text-[#ffb454]">Project</a>
+      <a href="#achievements" class="hover:text-[#ffb454]">Achievement</a>
+      <a href="#contact" class="hover:text-[#ffb454]">Kontak</a>
+    </div>
+  </div>
+</nav>
+
+<main class="relative max-w-5xl mx-auto px-6">
+  <section id="home" class="min-h-[85vh] grid md:grid-cols-2 gap-10 items-center py-12">
+  <div class="reveal">
+    <h1 class="text-5xl md:text-6xl font-bold leading-tight">Leonard Deven Djohan</h1>
+    <p class="mt-5 text-lg text-slate-300">Web developer yang sedang belajar menjadi penetration tester. Tinggal di Jakarta Barat.</p>
+    <ul class="mt-6 space-y-3 border-l-2 border-[#ffb454] pl-4">
+      <li><b>Universitas Pradita</b><br><span class="text-slate-300">2026 – sekarang</span></li>
+      <li><b>SMK Cinta Kasih Tzu Chi, jurusan PPLG</b><br><span class="text-slate-300">2023 – 2026</span></li>
+    </ul>
+    <a href="#projects" class="inline-block mt-8 px-6 py-3 rounded-full bg-[#ffb454] text-[#0d1230] font-bold">Lihat project saya</a>
+  </div>
+  <div class="reveal justify-self-center">
+    <div class="p-1.5 rounded-full bg-gradient-to-br from-[#ffb454] via-[#ff6ec7] to-[#6ea8ff]">
+      <img src="images/leonard.png" alt="Foto Leonard Deven Djohan"
+           class="w-64 h-64 md:w-80 md:h-80 rounded-full object-cover object-[50%_25%]">
+    </div>
+  </div>
+</section>  
+
+  <section id="skills" class="py-24">
+  <h2 class="text-3xl font-bold mb-8">Yang saya bisa</h2>
+  <ul class="list-disc pl-5 space-y-3 text-lg marker:text-[#ffb454]">
+    <li>Membuat web app dengan Laravel dan PHP</li>
+    <li>Membuat tampilan responsif dengan Tailwind CSS</li>
+    <li>Menambahkan interaksi dengan JavaScript</li>
+    <li>Sedang belajar penetration testing</li>
+  </ul>
+</section>
+
+  <section id="projects" class="py-24">
+    <h2 class="reveal text-3xl font-bold mb-8">Project</h2>
+    <div id="projectList" class="grid md:grid-cols-2 gap-5"></div>
+  </section>
+
+  <section id="achievements" class="py-24">
+    <h2 class="reveal text-3xl font-bold mb-8">Achievement</h2>
+    <div id="achievementList" class="space-y-4"></div>
+  </section>
+
+  <section id="contact" class="reveal py-24 text-center">
+    <h2 class="text-4xl font-bold">Mari ngobrol</h2>
+    <p class="mt-3 text-slate-300">Terbuka untuk kolaborasi, magang, atau project freelance.</p>
+    <div class="mt-8 flex justify-center gap-4">
+      <a href="mailto:leonarddevendj@gmail.com" class="px-6 py-3 rounded-full bg-[#ffb454] text-[#0d1230] font-bold">Kirim email</a>
+      <a href="https://github.com/lyondzin" class="px-6 py-3 rounded-full border border-[#ffb454]">GitHub</a>
+    </div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
